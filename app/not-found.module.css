@@ -1,0 +1,54 @@
+.page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("/images/main_bg_img.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.header {
+    padding: 32px 40px 0;
+}
+
+.logoLink {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo {
+    width: auto;
+    height: auto;
+}
+
+.main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px 60px;
+}
+
+.content {
+    text-align: center;
+    max-width: 900px;
+}
+
+.title {
+    font-size: 70px;
+    margin: 0 0 20px;
+    color: var(--orange-color);
+    line-height: 1;
+}
+
+.text {
+    font-family: var(--font-anton);
+    font-size: 40px;
+    margin: 0;
+    color: #ffffff;
+    line-height: 1.2;
+}

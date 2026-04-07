@@ -1,0 +1,41 @@
+
+.searchForm {
+  position: relative;
+  width: 100%;
+}
+
+.searchInput {
+  width: calc(100% - 125px);
+  height: 72px;
+  border: none;
+  border-radius: 12px;
+  padding: 0 90px 0 35px;
+  background-color: #ffffff;
+  font-size: 16px;
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: var(--grey-color);
+}
+
+.searchButton {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  width: 52px;
+  height: 52px;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--dark-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.searchButton:hover {
+  background-color: #2a2a2a;
+}

@@ -1,0 +1,29 @@
+.recipesLabelsBar {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 0;
+}
+
+.recipesLabels, .tagsRow {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 65px;
+    width: 80%;
+}
+
+.recipesNb {
+    font-family: var(--font-anton);
+    font-size: 21px;
+    font-weight: bold;
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.tagsRow {
+    gap: 20px;
+    font-size: 14px;
+}

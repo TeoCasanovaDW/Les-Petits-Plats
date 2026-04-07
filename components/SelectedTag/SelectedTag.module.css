@@ -1,0 +1,14 @@
+.tag {
+    width: 195px;
+    height: 56px;
+    border-radius: 16px;
+    background-color: var(--orange-color);
+    color: var(--dark-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+}

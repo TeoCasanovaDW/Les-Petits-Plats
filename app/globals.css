@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-manrope);
+  color: var(--dark-color);
+}
+
+a {
+  text-decoration: none;
+}
+
+h1, h2 {
+  font-family: var(--font-anton);
+  color: #000;
+}
+
+:root {
+  --dark-color: #1B1B1B;
+  --orange-color: #FFD15B;
+  --grey-color: #7A7A7A;
+  --grey-bg: #EDEDED;
+}
+
+h1 {
+  color: var(--orange-color);
+}
